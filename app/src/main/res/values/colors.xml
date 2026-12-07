@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coffee_primary">#6D4C41</color>
+    <color name="coffee_dark">#4E342E</color>
+    <color name="coffee_light">#D7CCC8</color>
+    <color name="coffee_accent">#FFB300</color>
+    <color name="coffee_bg">#FBF7F4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#757575</color>
+    <color name="favorite">#E53935</color>
+
+    <!-- Warna latar gambar tiap menu kopi -->
+    <color name="espresso">#3E2723</color>
+    <color name="americano">#5D4037</color>
+    <color name="cappuccino">#8D6E63</color>
+    <color name="latte">#A1887F</color>
+    <color name="gula_aren">#BF8040</color>
+    <color name="mocha">#795548</color>
+</resources>

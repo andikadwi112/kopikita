@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Popup menu untuk setiap item riwayat pesanan -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_detail"
+        android:title="@string/action_detail" />
+    <item
+        android:id="@+id/popup_delete"
+        android:title="@string/action_delete" />
+</menu>

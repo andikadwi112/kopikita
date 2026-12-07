@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">KopiKita</string>
+    <string name="app_tagline">Pesan kopi favoritmu, ambil tanpa antre</string>
+
+    <!-- Judul activity -->
+    <string name="title_order">Form Pemesanan</string>
+    <string name="title_confirm">Konfirmasi Pesanan</string>
+
+    <!-- Tab & drawer -->
+    <string name="tab_menu">Menu</string>
+    <string name="tab_history">Riwayat</string>
+    <string name="nav_open">Buka menu navigasi</string>
+    <string name="nav_close">Tutup menu navigasi</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_history">Riwayat Pesanan</string>
+    <string name="nav_order">Pesan Sekarang</string>
+    <string name="nav_section_other">Lainnya</string>
+    <string name="nav_call">Hubungi Kami</string>
+    <string name="nav_location">Lokasi Kedai</string>
+    <string name="nav_about">Tentang Aplikasi</string>
+
+    <!-- Menu -->
+    <string name="action_share">Bagikan</string>
+    <string name="action_website">Kunjungi Website</string>
+    <string name="action_about">Tentang</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_copy">Salin Deskripsi</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_detail">Lihat Detail</string>
+    <string name="more_options">Opsi lainnya</string>
+
+    <!-- Main -->
+    <string name="fab_order">Buat pesanan baru</string>
+    <string name="about_message">KopiKita v1.0\n\nAplikasi pemesanan kopi untuk Tugas 1 Pemrograman Android.\n\nMateri: Activity, Intent, Lifecycle, Debugging, Testing, User Interaction, Navigasi, dan RecyclerView.</string>
+    <string name="exit_title">Keluar aplikasi?</string>
+    <string name="exit_message">Apakah kamu yakin ingin keluar dari KopiKita?</string>
+    <string name="exit_yes">Keluar</string>
+    <string name="cancel">Batal</string>
+    <string name="ok">OK</string>
+    <string name="share_app_text">Yuk pesan kopi lewat aplikasi KopiKita!</string>
+    <string name="share_via">Bagikan melalui</string>
+    <string name="no_app_found">Tidak ada aplikasi yang bisa menangani aksi ini</string>
+
+    <!-- Menu kopi & detail -->
+    <string name="coffee_image">Gambar kopi</string>
+    <string name="favorite_badge">Favorit</string>
+    <string name="tap_hint">Ketuk dua kali gambar untuk menandai favorit</string>
+    <string name="favorite_added">%1$s ditambahkan ke favorit</string>
+    <string name="favorite_removed">%1$s dihapus dari favorit</string>
+    <string name="btn_order_this">Pesan Kopi Ini</string>
+    <string name="copied">Deskripsi disalin ke clipboard</string>
+    <string name="share_coffee_text">Coba %1$s di KopiKita, cuma %2$s!</string>
+    <string name="long_press_hint">Tekan lama deskripsi untuk menu konteks</string>
+
+    <!-- Form pemesanan -->
+    <string name="section_customer">Data Pemesan</string>
+    <string name="hint_name">Nama lengkap</string>
+    <string name="hint_phone">Nomor HP</string>
+    <string name="section_menu">Pilih Kopi</string>
+    <string name="section_size">Ukuran</string>
+    <string name="size_regular">Regular</string>
+    <string name="size_large">Large (+Rp 5.000)</string>
+    <string name="section_topping">Topping (+Rp 3.000 / item)</string>
+    <string name="topping_shot">Extra Shot</string>
+    <string name="topping_cream">Whipped Cream</string>
+    <string name="topping_boba">Boba</string>
+    <string name="iced">Es (dingin)</string>
+    <string name="section_sugar">Tingkat Gula</string>
+    <string name="section_qty">Jumlah (diskon 10% untuk 5 cup atau lebih)</string>
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+    <string name="section_pickup">Waktu Pengambilan</string>
+    <string name="pick_date">Pilih Tanggal</string>
+    <string name="pick_time">Pilih Jam</string>
+    <string name="pickup_not_set">Belum dipilih</string>
+    <string name="section_notes">Catatan</string>
+    <string name="hint_notes">Contoh: tidak pakai sedotan</string>
+    <string name="total_label">Total: %1$s</string>
+    <string name="btn_next">Lanjut ke Konfirmasi</string>
+    <string name="error_name">Nama wajib diisi</string>
+    <string name="error_phone">Nomor HP minimal 10 digit</string>
+    <string name="error_pickup">Pilih tanggal dan jam pengambilan dulu</string>
+    <string name="qty_max">Maksimal 20 cup per pesanan</string>
+    <string name="qty_min">Minimal 1 cup</string>
+    <string name="notes_received">Catatan diterima dari aplikasi lain</string>
+    <string name="discard_title">Batalkan pesanan?</string>
+    <string name="discard_message">Data yang sudah kamu isi akan hilang.</string>
+    <string name="discard_yes">Ya, batalkan</string>
+    <string name="discard_no">Lanjut mengisi</string>
+    <string name="order_saved">Pesanan berhasil dibuat (bayar: %1$s)</string>
+    <string name="order_edit">Silakan ubah pesananmu</string>
+
+    <!-- Konfirmasi -->
+    <string name="section_summary">Ringkasan Pesanan</string>
+    <string name="section_payment">Metode Pembayaran</string>
+    <string name="pay_cash">Tunai</string>
+    <string name="pay_qris">QRIS</string>
+    <string name="pay_transfer">Transfer Bank</string>
+    <string name="btn_edit">Ubah</string>
+    <string name="btn_confirm">Konfirmasi</string>
+
+    <!-- Riwayat -->
+    <string name="history_empty">Belum ada pesanan.\nTekan tombol + untuk memesan.</string>
+    <string name="delete_title">Hapus pesanan?</string>
+    <string name="delete_message">Pesanan atas nama %1$s akan dihapus dari riwayat.</string>
+    <string name="order_deleted">Pesanan dihapus</string>
+    <string name="order_item_title">%1$s × %2$d</string>
+    <string name="order_item_subtitle">%1$s • ambil %2$s %3$s</string>
+
+    <!-- Kontak kedai (dipakai implicit intent) -->
+    <string name="shop_phone">081234567890</string>
+    <string name="shop_address">Universitas Siber Asia, Jakarta</string>
+    <string name="shop_website">https://developer.android.com</string>
+
+    <string-array name="sugar_levels">
+        <item>Tanpa gula</item>
+        <item>Sedikit</item>
+        <item>Normal</item>
+        <item>Manis</item>
+        <item>Ekstra manis</item>
+    </string-array>
+</resources>

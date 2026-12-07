@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Popup menu yang ditempelkan ke ImageButton di DetailActivity -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_share"
+        android:title="@string/action_share" />
+    <item
+        android:id="@+id/popup_website"
+        android:title="@string/action_website" />
+</menu>

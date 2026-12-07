@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".OrderActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        style="@style/AppToolbar" />
+
+    <!-- ScrollView: form panjang bisa digulir -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <!-- ===== EditText dengan inputType berbeda ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_customer" />
+
+            <EditText
+                android:id="@+id/et_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="name"
+                android:hint="@string/hint_name"
+                android:inputType="textPersonName|textCapWords"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/et_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="phone"
+                android:hint="@string/hint_phone"
+                android:inputType="phone"
+                android:minHeight="48dp" />
+
+            <!-- ===== Spinner ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_menu" />
+
+            <Spinner
+                android:id="@+id/sp_coffee"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+
+            <!-- ===== RadioButton (pilih satu) ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_size" />
+
+            <RadioGroup
+                android:id="@+id/rg_size"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_regular"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="@string/size_regular" />
+
+                <RadioButton
+                    android:id="@+id/rb_large"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="@string/size_large" />
+            </RadioGroup>
+
+            <!-- ===== CheckBox (pilih banyak) ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_topping" />
+
+            <CheckBox
+                android:id="@+id/cb_shot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/topping_shot" />
+
+            <CheckBox
+                android:id="@+id/cb_cream"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/topping_cream" />
+
+            <CheckBox
+                android:id="@+id/cb_boba"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/topping_boba" />
+
+            <!-- ===== Switch (on/off) ===== -->
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_iced"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:minHeight="48dp"
+                android:text="@string/iced"
+                android:textSize="16sp" />
+
+            <!-- ===== SeekBar ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_sugar" />
+
+            <SeekBar
+                android:id="@+id/sb_sugar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="4"
+                android:progress="2" />
+
+            <TextView
+                android:id="@+id/tv_sugar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/coffee_primary" />
+
+            <!-- ===== Button dengan android:onClick (Pertemuan 2) ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_qty" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_minus"
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:onClick="decreaseQuantity"
+                    android:text="@string/minus"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/tv_qty"
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:text="1" />
+
+                <Button
+                    android:id="@+id/btn_plus"
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:onClick="increaseQuantity"
+                    android:text="@string/plus"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <!-- ===== Date & Time Picker ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_pickup" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_date"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:onClick="showDatePicker"
+                    android:text="@string/pick_date" />
+
+                <Button
+                    android:id="@+id/btn_time"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:onClick="showTimePicker"
+                    android:text="@string/pick_time" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_pickup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/pickup_not_set"
+                android:textColor="@color/coffee_primary" />
+
+            <!-- ===== EditText multi-line ===== -->
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/section_notes" />
+
+            <EditText
+                android:id="@+id/et_notes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:hint="@string/hint_notes"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="2" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bar bawah: total + tombol lanjut -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tv_total"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/coffee_dark"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_next" />
+    </LinearLayout>
+</LinearLayout>
